@@ -1,5 +1,7 @@
 # karma-sharding
 
+```NOTE: This repo is archived as it was last in use years ago and is no longer current.```
+
 [![npm version](https://img.shields.io/npm/v/karma-sharding.svg?style=flat-square)](https://www.npmjs.com/package/karma-sharding)
 [![NSP Status](https://nodesecurity.io/orgs/rschuft/projects/ed021736-08cf-4f6d-9796-4132029edac3/badge)](https://nodesecurity.io/orgs/rschuft/projects/ed021736-08cf-4f6d-9796-4132029edac3)
 [![npm downloads](https://img.shields.io/npm/dm/karma-sharding.svg?style=flat-square)](https://www.npmjs.com/package/karma-sharding)
